@@ -1,4 +1,4 @@
-const apiKey = "35829758ca9003cb93c6323144243801"; // API key from OpenWeather Website
+const apiKey = "YOUR API KEY"; // API key from OpenWeather Website
 
 async function getWeather(){
     const city = document.getElementById("cityInput").value;
@@ -71,3 +71,4 @@ async function getLocationWeather(){
             }
     );
 }
+
